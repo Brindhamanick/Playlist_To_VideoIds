@@ -1,0 +1,6 @@
+streamlit
+yt-dlp>=2025.10.14
+google-api-python-client
+google-auth
+google-auth-oauthlib
+python-dotenv
